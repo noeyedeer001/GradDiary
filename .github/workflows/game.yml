@@ -18,7 +18,7 @@ jobs:
       - run: git diff --exit-code -- docs
   browser:
     needs: package
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     strategy:
       fail-fast: false
