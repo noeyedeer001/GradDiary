@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="316" height="50" viewBox="0 0 316 50" role="img" aria-label="领取 404 工位钥匙 · 开始三年">
+  <rect x="2" y="6" width="312" height="44" rx="10" fill="#362e41"/>
+  <rect x="2" y="2" width="312" height="44" rx="10" fill="#ffb640" stroke="#362e41" stroke-width="2.4"/>
+  <path d="M5 41 Q5 45 12 45 H304 Q311 45 311 41 V39 H5 Z" fill="#ed852c" opacity="0.9"/>
+  <rect x="2" y="2" width="312" height="44" rx="10" fill="none" stroke="#362e41" stroke-width="2.4"/>
+  <polygon points="24,15 24,31 37,23" fill="#362e41"/>
+  <text x="48" y="28.6" text-anchor="start" fill="#362e41" font-family="'PingFang SC','Microsoft YaHei UI','Hiragino Sans GB','Noto Sans CJK SC',system-ui,-apple-system,sans-serif" font-size="16" font-weight="800" letter-spacing="0.5">领取 404 工位钥匙 · 开始三年</text>
+</svg>

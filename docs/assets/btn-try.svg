@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="48" viewBox="0 0 162 48" role="img" aria-label="先试一回合">
+  <rect x="2" y="6" width="158" height="42" rx="10" fill="#362e41"/>
+  <rect x="2" y="2" width="158" height="42" rx="10" fill="#dff2e3" stroke="#362e41" stroke-width="2.4"/>
+  <path d="M5 39 Q5 43 12 43 H150 Q157 43 157 39 V37 H5 Z" fill="#b8dbc0" opacity="0.9"/>
+  <rect x="2" y="2" width="158" height="42" rx="10" fill="none" stroke="#362e41" stroke-width="2.4"/>
+  <path d="M25 13 L27 19 L33 21 L27 23 L25 29 L23 23 L17 21 L23 19 Z" fill="#205b54"/>
+  <text x="43" y="27.4" text-anchor="start" fill="#1c524a" font-family="'PingFang SC','Microsoft YaHei UI','Hiragino Sans GB','Noto Sans CJK SC',system-ui,-apple-system,sans-serif" font-size="15.5" font-weight="800" letter-spacing="0.5">先试一回合</text>
+</svg>

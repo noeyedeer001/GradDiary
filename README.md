@@ -9,11 +9,11 @@
 报到第一天，师姐说靠窗的工位归你。至于椅子，要等猫醒来。
 
 <p>
-  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="https://img.shields.io/badge/%E2%96%B6_%E7%AB%8B%E5%8D%B3%E5%9C%A8%E7%BA%BF%E6%B8%B8%E7%8E%A9-404_%E5%AE%9E%E9%AA%8C%E5%AE%A4-e27d3c?style=for-the-badge" alt="立即在线游玩"></a>
+  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="docs/assets/btn-play.svg" height="46" alt="▶ 立即在线游玩"></a>
   &nbsp;
-  <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="https://img.shields.io/badge/%E2%9C%A8_%E5%85%88%E8%AF%95%E4%B8%80%E5%9B%9E%E5%90%88-%E4%BA%92%E5%8A%A8%E5%B1%95%E7%A4%BA%E9%A1%B5-205b54?style=for-the-badge" alt="先试一回合"></a>
+  <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="docs/assets/btn-try.svg" height="46" alt="✨ 先试一回合"></a>
   &nbsp;
-  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="https://img.shields.io/badge/%E2%AC%87_%E7%A6%BB%E7%BA%BF%E5%8D%95%E6%96%87%E4%BB%B6-%E5%8F%8C%E5%87%BB%E5%8D%B3%E7%8E%A9-3d354a?style=for-the-badge" alt="下载单文件离线版"></a>
+  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="docs/assets/btn-offline.svg" height="46" alt="⬇ 离线单文件"></a>
 </p>
 
 <p>
@@ -114,7 +114,7 @@
         <p><strong>六个理工方向，六种研究节奏</strong></p>
         <p>材料化学、计算仿真、AI 数据、物理测量、机械工程、理论数学——不是换皮文案，每个方向都有专属核心问题、排程连招与学科事件池。</p>
         <p><strong>七位周老师 × 十一项自带代价的特质</strong></p>
-        <p>从<em>“第三张图的轴为什么不从零开始？”</em>的细节控、<em>“刚落地，十分钟后开个会？”</em>的神秘出差型，到<em>“先吃饭，吃完我们再想。”</em>的温暖鼓励型；再搭配<strong>截止日期战神</strong>、<strong>AI 原住民</strong>、<strong>「再改改这张图」</strong>等两项特质开局。</p>
+        <p>从细节控（<em>“第三张图的轴为什么不从零开始？”</em>）、神秘出差（<em>“刚落地，十分钟后开个会？”</em>）到温暖鼓励（<em>“先吃饭，吃完我们再想。”</em>），再搭配<strong>截止日期战神</strong>、<strong>AI 原住民</strong>、<strong>「再改改这张图」</strong>等两项特质。</p>
       </td>
     </tr>
   </tbody>
@@ -137,32 +137,32 @@
     <tr>
       <td><strong>材料与化学</strong></td>
       <td>为什么同一配方，换个批次就会开裂？</td>
-      <td>制备后接写作多写 1 页；连续制备第二次额外提可靠性</td>
+      <td>制备后接写作多写 1 页；连做第二次提可靠性</td>
     </tr>
     <tr>
       <td><strong>计算与仿真</strong></td>
       <td>怎样用更少的计算，复现复杂的变化？</td>
-      <td>本周启动、下周交付 2 份证据；先读文献再提交多 1 份</td>
+      <td>本周提交、下周交付 2 份；读文献后交多 1 份</td>
     </tr>
     <tr>
       <td><strong>AI 与数据</strong></td>
       <td>小样本模型换个实验室还能用吗？</td>
-      <td>先读文献再训多 2 份证据；连续硬训会<strong>过拟合 −1</strong></td>
+      <td>先读文献再训多 2 份；连续硬训会<strong>过拟合 −1</strong></td>
     </tr>
     <tr>
       <td><strong>物理与测量</strong></td>
       <td>怎样从漂移和噪声里找出微弱信号？</td>
-      <td><strong>睡饱再测</strong>多 2 份证据；复核时额外增加可靠性</td>
+      <td><strong>睡饱再测</strong>多 2 份证据；复核额外提可靠性</td>
     </tr>
     <tr>
       <td><strong>机械与工程</strong></td>
       <td>轻一克与多撑一阵能否同时做到？</td>
-      <td>和同门讨论后再做原型多 2 份证据；带原型汇报多 1 项</td>
+      <td>讨论后再做原型多 2 份；带原型汇报多 1 项</td>
     </tr>
     <tr>
       <td><strong>理论与数学</strong></td>
       <td>看似成立的规律，在哪个条件下失效？</td>
-      <td>读文献后推导提升机制深度；连续推导多 2 份证据</td>
+      <td>读文献后推导提机制深度；连续推导多 2 份</td>
     </tr>
   </tbody>
 </table>
@@ -209,18 +209,20 @@
       <td width="47%" valign="middle">
         <p><strong>真实又好笑的科研日常</strong></p>
         <ul>
-          <li><strong>23:58 导师「正在输入中……」</strong>：消失了，出现了，又消失了</li>
-          <li><strong>颜色取名权</strong>：六瓶样品，左起叫黑、挺黑、非常黑</li>
-          <li><strong>百分之百</strong>：测试集满分刚想截图，小满按住了鼠标</li>
-          <li><strong>显然可得</strong>：昨天的四个大字，今天的你想报案</li>
-          <li><strong>最后一颗螺丝</strong>：整机装完，桌上还剩一颗判断题</li>
+          <li><strong>23:58 正在输入中……</strong>：出现、消失、又出现</li>
+          <li><strong>颜色取名权</strong>：六瓶样品叫黑、挺黑、非常黑</li>
+          <li><strong>百分之百</strong>：刚想截图，小满按住了鼠标</li>
+          <li><strong>显然可得</strong>：昨天的四个字，今天的你想报案</li>
+          <li><strong>最后一颗螺丝</strong>：装完机，桌上多了一道判断题</li>
           <li><strong>硬盘彩蛋</strong>：藏着 <code>多层结构_最终版_真的最终版</code></li>
         </ul>
         <p><strong>投稿返修 × 一页 PPT 挑战</strong></p>
         <p>以五维稿件质量投稿《窄门学报》《交叉前沿》《意外结果通讯》，直面要求引 18 篇文献的 Reviewer #3；开题、中期与答辩 30 秒亮投影——周老师说<strong>“标题页也算一页”</strong>。</p>
       </td>
-      <td width="53%" valign="middle">
+      <td width="53%" align="center" valign="middle">
         <a href="docs/assets/screenshots/story.png"><img src="docs/assets/screenshots/story.png" alt="随机事件弹窗：出差的发票，三次改签与四张票据" width="100%"></a>
+        <br>
+        <sub>随机事件 · 「出差的发票」与即时成就提示</sub>
       </td>
     </tr>
   </tbody>
@@ -272,12 +274,13 @@
           <li><strong>轻松模式</strong>：报到页点「标准模式」切换 <strong>☀ 轻松模式</strong>，安心看剧情</li>
           <li><strong>键盘快捷</strong>：<kbd>1</kbd>–<kbd>6</kbd> 选卡、<kbd>Backspace</kbd> 撤销、<kbd>Enter</kbd> 开周、<kbd>Esc</kbd> 关窗</li>
           <li><strong>研究档案</strong>：随时核对学分、汇报、证据、论文与三本期刊匹配度</li>
-          <li><strong>跨设备存档</strong>：右上角齿轮菜单可导出 / 导入 JSON 备份，不上传云端</li>
+          <li><strong>跨设备存档</strong>：齿轮菜单导出 / 导入 JSON 备份，数据留在本地</li>
           <li><strong>摸摸橘猫</strong>：每周摸一次加心情，攒够次数可解锁隐藏徽章与结局</li>
         </ul>
+        <p><sub>💾 <strong>存档与隐私提示</strong>：进度存于本机浏览器 <code>localStorage</code>（含自动存档与 3 个手动存档位），不联网也不上传云端；清除浏览器缓存或换设备前，记得先导出 JSON 备份。</sub></p>
       </td>
       <td width="33%" align="center" valign="middle">
-        <a href="docs/assets/screenshots/mobile.png"><img src="docs/assets/screenshots/mobile.png" width="215" alt="390px 手机竖屏实机界面，完整适配移动浏览器触控操作"></a>
+        <a href="docs/assets/screenshots/mobile.png"><img src="docs/assets/screenshots/mobile.png" width="190" alt="390px 手机竖屏实机界面，完整适配移动浏览器触控操作"></a>
         <br>
         <sub>手机竖屏实机画面（390 × 844）</sub>
       </td>
@@ -304,7 +307,7 @@
 <br>
 
 <div align="center">
-  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="https://img.shields.io/badge/%E2%96%B6_%E9%A2%86%E5%8F%96_404_%E5%B7%A5%E4%BD%8D%E9%92%A5%E5%8C%99-%E5%BC%80%E5%A7%8B%E4%BD%A0%E7%9A%84%E7%A0%94%E7%A9%B6%E7%94%9F%E4%B8%89%E5%B9%B4-e27d3c?style=for-the-badge" alt="领取 404 工位钥匙，开始你的研究生三年"></a>
+  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="docs/assets/btn-start-bottom.svg" height="48" alt="▶ 领取 404 工位钥匙 · 开始三年"></a>
   <p><sub>如果 404 的某盏灯、某只橘猫或某次“最终版”让你会心一笑，欢迎点颗 <strong>Star</strong>，或转给正在改图的同门。</sub></p>
 </div>
 
@@ -325,7 +328,7 @@ node tests/showcase.cjs    # 互动展示页逻辑与项目内全部相对链接
 ```
 
 - **三引擎持续集成**：每次推送由 [GitHub Actions](.github/workflows/game.yml) 在 **Chromium、Firefox、WebKit** 下验证桌面（`1366 × 768`）与手机（`390 × 844`）交互及 PNG 纪念卡导出，详见 [验证记录](TESTING.md) 与 [贡献指南](CONTRIBUTING.md)。
-- **创作署名**：Neal Peng 发起创作，OpenAI ChatGPT 辅助编程、美术与叙事设计。学校、人物、期刊与培养要求均属虚构。
+- **创作署名**：Neal Peng 发起创作，OpenAI ChatGPT 辅助编程、美术与叙事，校名、人物与期刊均属虚构。
 - **许可范围**：程序代码、构建与测试脚本按 [MIT 协议](LICENSE) 开源；像素原画、剧情文本、图标与曲谱许可见 [ASSETS.md](ASSETS.md)。
 
 </details>

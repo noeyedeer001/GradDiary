@@ -9,11 +9,11 @@
 Your labmate says the desk by the window is yours. The chair is yours too — once the orange cat wakes up.
 
 <p>
-  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="https://img.shields.io/badge/%E2%96%B6_Play_Online-Lab_404_(Chinese)-e27d3c?style=for-the-badge" alt="Play Online"></a>
+  <a href="https://noeyedeer001.github.io/GradDiary/"><img src="docs/assets/btn-play-en.svg" height="46" alt="Play Online"></a>
   &nbsp;
-  <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="https://img.shields.io/badge/%E2%9C%A8_Try_One_Turn-Interactive_Preview-205b54?style=for-the-badge" alt="Try One Decision"></a>
+  <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="docs/assets/btn-try-en.svg" height="46" alt="Try One Turn"></a>
   &nbsp;
-  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="https://img.shields.io/badge/%E2%AC%87_Offline_HTML-Single_File-3d354a?style=for-the-badge" alt="Offline Single HTML"></a>
+  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="docs/assets/btn-offline-en.svg" height="46" alt="Offline HTML"></a>
 </p>
 
 <p>
@@ -141,7 +141,7 @@ Each of 18 pivotal weeks gives you **three time slots** for coursework/reading, 
         </ul>
       </td>
       <td width="33%" align="center" valign="middle">
-        <a href="docs/assets/screenshots/mobile.png"><img src="docs/assets/screenshots/mobile.png" width="215" alt="Mobile portrait layout tested at 390x844 across Chromium, Firefox, and WebKit"></a>
+        <a href="docs/assets/screenshots/mobile.png"><img src="docs/assets/screenshots/mobile.png" width="190" alt="Mobile portrait layout tested at 390x844 across Chromium, Firefox, and WebKit"></a>
         <br>
         <sub>Mobile portrait UI (390 × 844)</sub>
       </td>
