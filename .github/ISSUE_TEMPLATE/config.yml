@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ▶ 在线游玩《研究生日记》 / Play Online
+    url: https://noeyedeer001.github.io/GradDiary/
+    about: 免登录、零后端，打开浏览器即可直接进入 404 实验室开始研究生三年。
+  - name: ✨ 互动项目展示页 / Interactive Showcase
+    url: https://noeyedeer001.github.io/GradDiary/about.html
+    about: 先试着回复小满的一条群聊约定，快速预览 6 个理工科研究方向。

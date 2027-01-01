@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db
+*.zip
+*.log
+GradDiary_404_*.json
+研究生日记_*.txt
+研究生日记_*.png

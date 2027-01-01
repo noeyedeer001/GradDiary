@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>研究生日记 · 404 实验室</title>
+<meta name="description" content="报到第一天，师姐说靠窗的工位归你。至于椅子，要等猫醒来。用 18 个关键周走完硕士三年。">
+<meta name="theme-color" content="#fff5de">
+<meta property="og:title" content="研究生日记 · 404 实验室">
+<meta property="og:description" content="本游戏已通过同行评审，但审稿人仍建议补充实验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://noeyedeer001.github.io/GradDiary/assets/room.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="finish.css">
+</head>
+<body>
+<img hidden id="illustration" alt="" src="../docs/assets/room.png">
+<div id="front" hidden></div><main>
+<header>
+<div class="brand"><i data-i="logo"></i><h1>研究生日记</h1><i data-i="spark"></i></div>
+<nav><button data-do="chat" id="group"><i data-i="chat"></i><span>课题组</span></button><button data-do="log"><i data-i="diary"></i><span>日记本</span></button><button data-do="album"><i data-i="cup"></i><span>纪念册</span></button><button data-do="music" id="sound"></button><button data-do="settings" aria-label="游戏设置" title="设置与存档"><i data-i="gear"></i></button></nav>
+</header>
+<div class="layout">
+<section class="scene panel" aria-label="综合楼 404 实验室">
+<div class="landscape"></div><div id="air"></div>
+<div class="clock"><b id="date"></b><span id="week"></span></div>
+<button id="cat" data-do="cat" aria-label="摸摸橘猫" title="摸摸橘猫"><em>z</em><em>z</em><em>Z</em></button>
+<button id="ping" data-do="chat" hidden></button><div id="location"><i data-i="pin"></i>综合楼 · 404 室</div>
+<div id="decor"></div><button id="tour" data-do="tour">校园地图</button><div id="flair"></div>
+</section>
+<section id="stats" class="panel"></section>
+</div>
+<section class="panel planner">
+<div class="heading"><h2><i data-i="cal"></i>本周安排</h2><span id="guide"></span><button class="flat help" data-do="help">玩法说明 <strong>?</strong></button></div>
+<button id="graduation" hidden data-do="legacy"></button><div id="strategy"></div><div id="choices"></div><div class="schedule"><div id="queue"></div><button id="go" data-do="go"></button></div>
+<div id="hint"></div>
+</section>
+<footer><span id="autosave"></span><button data-do="track" id="track"></button></footer>
+</main>
+<div id="veil" hidden><article class="panel" role="dialog" aria-modal="true" aria-label="研究生日记" tabindex="-1" id="pop"></article></div>
+<input type="file" id="file" hidden accept=".json,application/json"><div id="toast" role="status"></div>
+<script src="icons.js"></script>
+<script src="story.js"></script>
+<script src="../data/college.js"></script>
+<script src="../data/encounters.js"></script>
+<script src="../data/life.js"></script>
+<script src="../data/album.js"></script>
+<script src="chat.js"></script>
+<script src="slides.js"></script>
+<script src="game.js"></script>
+<script src="research.js"></script>
+<script src="legacy.js"></script>
+<script src="ui.js"></script>
+<script src="screens.js"></script>
+<script src="vault.js"></script>
+<script src="play.js"></script>
+</body></html>

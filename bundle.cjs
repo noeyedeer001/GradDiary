@@ -1,0 +1,25 @@
+const fs=require('fs'),p=require('path'),assert=require('node:assert/strict')
+process.chdir(__dirname)
+let read=n=>fs.readFileSync(p.join('src',n),'utf8'),pic=n=>'data:image/png;base64,'+fs.readFileSync('docs/assets/'+n+'.png').toString('base64')
+let html=read('index.html'),scripts=[],room=pic('room'),campus=pic('campus')
+html=html.replace(/<script src="([^"]+)"><\/script>/g,(_,f)=>{scripts.push(read(f));return ''})
+html=html.replace(/<link rel="stylesheet" href="([^"]+)">/g,(_,f)=>'<style>'+read(f).replaceAll('url(../docs/assets/room.png)','var(--room)').replaceAll('url(../docs/assets/campus.png)','var(--campus)').replace(':root{--room:var(--room);--campus:var(--campus)}','')+'</style>')
+html=html.replace('src="../docs/assets/room.png"',()=> 'src="'+room+'"')
+const boot="const __toUrl=src=>{if(typeof src!=='string'||!src.startsWith('data:')||typeof URL==='undefined'||!URL.createObjectURL||typeof Blob==='undefined'||typeof atob==='undefined')return src||'';const i=src.indexOf(','),m=src.slice(0,i).match(/:([^;]+)/),raw=atob(src.slice(i+1)),u=new Uint8Array(raw.length);for(let k=0;k<raw.length;k++)u[k]=raw.charCodeAt(k);return URL.createObjectURL(new Blob([u],{type:m?m[1]:'image/png'}))};\nconst __roomUrl=__toUrl(document.getElementById('illustration').src),__campusUrl=__toUrl(\""+campus+"\");\ndocument.documentElement.style.setProperty('--room','url(\"'+__roomUrl+'\")');\ndocument.documentElement.style.setProperty('--campus','url(\"'+__campusUrl+'\")');\nif(typeof Image!=='undefined'){new Image().src=__roomUrl;new Image().src=__campusUrl;}\n"
+let code='(()=>{\n'+boot+scripts.join('\n;\n')+'\n})();'
+assert.equal(scripts.length,15)
+assert(!code.includes('</script>'));new Function(code)
+html=html.replace('</body>',()=>'<script>'+code+'</script></body>')
+assert(!/<(script|link) [^>]*(src|href)=/.test(html))
+fs.mkdirSync('docs',{recursive:true})
+fs.writeFileSync('docs/index.html',html)
+fs.writeFileSync('docs/.nojekyll','')
+console.log('Ready',Buffer.byteLength(html),'bytes')
+
+// Reuse the character dialogue and route descriptions in the project preview.
+const previewData=new Function(fs.readFileSync('data/college.js','utf8')+'\n'+read('chat.js')+'\nreturn {routes,places,invite:group[0],tagline}')()
+const safe=JSON.stringify(previewData).replaceAll('<','\\u003c')
+const preview=read('about.html').replace('/*__PREVIEW__*/null',()=>safe)
+assert(preview.includes(safe))
+new Function(preview.split('<script>')[1].split('</script>')[0])
+fs.writeFileSync('docs/about.html',preview)
