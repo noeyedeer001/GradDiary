@@ -38,9 +38,10 @@ async function check(engine,width,height){
  await page.locator('#routes button').last().click()
  await page.getByText('最后一个反例',{exact:true}).waitFor()
  await fits()
- await page.locator('.hero .cta').click()
+ await page.locator('#fullGame').click()
  await page.waitForURL(base+'/index.html')
  await page.getByText('本游戏已通过同行评审，但审稿人仍建议补充实验。').waitFor()
+ await page.locator('#arrival').waitFor({state:'hidden'})
  await page.locator('#illustration').evaluate(img=>img.decode())
  await page.evaluate(async()=>{
   const cs=getComputedStyle(document.documentElement)

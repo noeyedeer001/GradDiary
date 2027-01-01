@@ -79,3 +79,10 @@ if(e.key==='Enter'&&e.target.tagName!=='BUTTON'){e.preventDefault();command('go'
 $('choices').addEventListener('pointerover',e=>{let b=e.target.closest('.act');if(b&&e.pointerType==='mouse')forecast(+b.dataset.do.split(':')[1])})
 $('choices').addEventListener('pointerleave',()=>forecast())
 phase()
+// Show the cover only once the room can be painted. Support old browsers and failed decodes.
+const revealDesk=()=>{ $('arrival').hidden=true }
+const illustration=$('illustration')
+if(typeof illustration.decode==='function'){
+ const fallback=setTimeout(revealDesk,4500)
+ illustration.decode().catch(()=>{}).then(()=>{clearTimeout(fallback);revealDesk()})
+}else revealDesk()

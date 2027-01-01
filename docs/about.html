@@ -7,7 +7,7 @@
 <meta name="description" content="走进像素校园，试着回复小满的一条群消息，选一个想带去研究生三年的问题。">
 <meta property="og:title" content="研究生日记 · The Grad Diaries">
 <meta property="og:description" content="本游戏已通过同行评审，但审稿人仍建议补充实验。">
-<meta property="og:image" content="https://noeyedeer001.github.io/GradDiary/assets/room.png">
+<meta property="og:image" content="https://noeyedeer001.github.io/GradDiary/assets/share.jpg">
 <meta name="theme-color" content="#fff8e8">
 <style>
 *{box-sizing:border-box}body{--ink:#312b38;--paper:#fff8e8;--red:#aa412d;--sea:#205b54;margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
@@ -24,6 +24,9 @@ button:hover,.cta:hover{background:#ffda9a}button:active,.cta:active{transform:t
 .routes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:17px}.routes button{padding:9px 5px;text-align:center;font-size:15px}
 .pic{background:url(assets/campus.png) 0 0/306% 306%;aspect-ratio:1.65;border:2px solid;margin-bottom:18px}.note{background:#ffefd0}.note p{font-size:15px}.last{text-align:center;padding:56px 0}.last p{margin:0 auto 24px;max-width:650px}footer{border-top:2px solid;padding:22px 0 36px}
 @media(max-width:760px){body{font-size:15px}.hero,.row{grid-template-columns:1fr;gap:22px;padding:28px 0}.hero{padding-top:24px}figure img{aspect-ratio:1.45;object-position:46% center}.stats{grid-template-columns:repeat(2,1fr);gap:10px}.stats b{font-size:20px}.panel{padding:16px}nav a{margin-left:10px}header{gap:4px}figcaption,.logo,small{font-size:11px}figcaption{top:10px;left:10px}.cta{display:block}.last{padding:34px 0}.routes{gap:10px}}
+#fullGame{display:block;margin-top:14px;font-size:16px;padding:10px 8px}
+#fullGame[hidden]{display:none}
+#try{scroll-margin-top:16px}
 </style>
 </head>
 <body>
@@ -33,8 +36,8 @@ button:hover,.cta:hover{background:#ffda9a}button:active,.cta:active{transform:t
 <section class="hero"><div><div class="num">THE GRAD DIARIES &nbsp; / &nbsp; 中文单人模拟游戏</div><h1>研究生日记</h1><p>本游戏已通过同行评审，但审稿人仍建议补充实验。</p></div><a class="cta" href="index.html">新生报到　▶</a></section>
 <div class="stats"><span><b>18</b>个关键周</span><span><b>6</b>个研究方向</span><span><b>155</b>个随机事件</span><span><b>12</b>种主结局</span></div>
 <section class="row" id="try">
-<div><span class="num">01 &nbsp; / &nbsp; 研一 · 第 2 周</span><h2>明早七点，<br>你来得了吗？</h2><p>一周只有三个时段。你想把图画完，想补觉，还想和小满一起吃顿热早饭。手机正好亮了。</p><p>试着回一句，再决定怎么安排这周。这里节选了游戏里的一个约定，试玩不会改动存档。</p></div>
-<div class="panel"><small>404 互助群（6）　/　小满 · 21:16</small><div id="message" class="bubble"></div><div id="options" class="answers" aria-live="polite"></div></div>
+<div><span class="num">01 &nbsp; / &nbsp; 研一 · 第 2 周</span><h2>明早七点，<br>你来得了吗？</h2><p>一周只有三个时段。你想把图画完，想补觉，还想和小满一起吃顿热早饭。手机正好亮了。</p><p>试着回一句，再决定怎么安排这周。这里节选了游戏里的一个约定，试玩不会改动存档，进入完整游戏后从报到日开始。</p></div>
+<div class="panel"><small>404 互助群（6）　/　小满 · 21:16</small><div id="message" role="status" class="bubble"></div><div id="options" class="answers"></div><a id="fullGame" hidden class="cta" href="index.html">进入完整游戏 · 新生报到 ▶</a></div>
 </section>
 <section class="row">
 <div><span class="num">02 &nbsp; / &nbsp; 课题选择</span><h2>有个问题，想了三年。</h2><p>做实验的同学在等一批样品，跑仿真的人盯着进度条。换个方向，排满同样三格日程，结果也会变。</p><div class="routes" id="routes"></div></div>
@@ -59,10 +62,11 @@ function turn(state='start'){
   plan:[['研究 → 社交 → 补觉','kept'],['研究 → 写作 → 社交','missed']],
   kept:[['再选一次','start']],missed:[['再选一次','start']],declined:[['再选一次','start']]
  }
- const lines={start:a[3]+'\n'+a[4].replace('<br>','\n'),plan:'你答应了小满。研究之后要紧接社交，怎么安排？',kept:a[9]+'\n\n兑现约定 · 默契 +2，心情 +7',missed:a[10]+'\n\n中间隔了一次写作，错过约定 · 心情 −5',declined:a[12]+'\n\n婉拒邀请 · 这周自由安排'}
+ const lines={start:a[3]+'\n'+a[4].replace('<br>','\n'),plan:'你答应了小满。测完就去食堂，还是先把论文写完？',kept:a[9]+'\n\n兑现约定 · 默契 +2，心情 +7',missed:a[10]+'\n\n中间隔了一次写作，错过约定 · 心情 −5',declined:a[12]+'\n\n婉拒邀请 · 这周自由安排'}
+ el('fullGame').hidden=state==='start'||state==='plan'
  el('message').textContent=lines[state]
  options.replaceChildren(...choices[state].map(([label,key])=>button(label,()=>turn(key))))
- if(document.activeElement===document.body && state!=='start')options.firstChild.focus({preventScroll:true})
+ if(document.activeElement===document.body && state!=='start') (el('fullGame').hidden ? options.firstChild : el('fullGame')).focus({preventScroll:true})
 }
 function select(i){
  const r=routes[i],p=[2,5,1,0,6,4][i]

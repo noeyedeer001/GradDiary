@@ -8,13 +8,17 @@
 
 报到第一天，师姐说靠窗的工位归你。至于椅子，要等猫醒来。
 
+一周只有三个时段。赶完明早要交的图，补个觉，还是陪小满做对照？<br>用 18 个关键周，走完你的硕士三年。
+
 <p>
   <a href="https://noeyedeer001.github.io/GradDiary/"><img src="docs/assets/btn-play.svg" height="46" alt="▶ 立即在线游玩"></a>
   &nbsp;
   <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="docs/assets/btn-try.svg" height="46" alt="✨ 先试一回合"></a>
   &nbsp;
-  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="docs/assets/btn-offline.svg" height="46" alt="⬇ 离线单文件"></a>
+  <a href="https://github.com/noeyedeer001/GradDiary/releases/download/v1.0.0-rc.1/GradDiary-v1.0.0-rc.1-offline.html"><img src="docs/assets/btn-offline.svg" height="46" alt="⬇ 离线单文件"></a>
 </p>
+
+<sub>中文单人游戏 · 免登录 · 电脑与手机均可游玩 · 离线下载为候选版 v1.0.0-rc.1</sub>
 
 <p>
   <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="https://img.shields.io/github/v/release/noeyedeer001/GradDiary?include_prereleases&label=Release&color=b75336&style=flat" alt="最新版本"></a>
@@ -33,11 +37,16 @@
 
 <p><strong>硕士三年 · 18 个关键周 · 6 个理工方向 · 7 位导师 · 11 项特质 · 155 个事件 · 12 种结局</strong></p>
 
-<sub>中文像素风生活模拟游戏 · 单人 · 免登录 · 零后端 · 浏览器合成背景音乐 · 桌面与手机均可流畅游玩</sub>
-
 </div>
 
-<br>
+> 进度保存在当前浏览器。换设备、清除网站数据，或从在线版切换到离线版前，记得在设置里导出 JSON 备份。
+
+<details>
+<summary>看 11 秒实机画面轮播 · 报到、选题、排程、做选择</summary>
+
+![研究生日记四幕演示](docs/assets/tour.gif)
+
+</details>
 
 ## ☕ 先玩一回合：明早七点，你来得了吗？
 
@@ -45,7 +54,7 @@
 > 谁能陪我做一次对照？仪器约到了，时间是早上七点。<br>
 > 那是我昨晚能抢到的最晚的早上。
 
-你回了句「我来，测完一起去食堂」。同门会记住你的每一次约定——接下来怎么排？点开一行看看她怎么说：
+你回了句「我来，测完一起去食堂」。同门会记住你的每一次约定——接下来怎么排？展开看看她的回复。
 
 <details>
 <summary><b>方案 A：研究 → 社交 → 好好睡觉</b></summary>
@@ -69,7 +78,7 @@
 
 ---
 
-## 🖥️ 推开 404 的门：每周只有三个时段
+## 🖥️ 推开 404 的门
 
 上课 / 读文献、做研究、开组会、写论文、去社交、好好睡觉——每周选三次，可以重复，**但顺序会影响结果**。导师明早要看图，小满约了早七点测对照，仿真刚收敛，放大模型却发现边界条件设反了。
 
@@ -80,6 +89,8 @@
 </div>
 
 <br>
+<details>
+<summary>查看排程技巧、连招与考核规则</summary>
 
 <table>
   <tbody>
@@ -100,28 +111,17 @@
   </tbody>
 </table>
 
----
+</details>
 
+---
 ## 🔬 选一个想弄明白三年的问题
 
-<table>
-  <tbody>
-    <tr>
-      <td width="53%" valign="middle">
-        <a href="docs/assets/screenshots/profile.png"><img src="docs/assets/screenshots/profile.png" alt="新生报到页面：六大研究方向与七位导师风格" width="100%"></a>
-      </td>
-      <td width="47%" valign="middle">
-        <p><strong>六个理工方向，六种研究节奏</strong></p>
-        <p>材料化学、计算仿真、AI 数据、物理测量、机械工程、理论数学——不是换皮文案，每个方向都有专属核心问题、排程连招与学科事件池。</p>
-        <p><strong>七位周老师 × 十一项自带代价的特质</strong></p>
-        <p>从细节控（<em>“第三张图的轴为什么不从零开始？”</em>）、神秘出差（<em>“刚落地，十分钟后开个会？”</em>）到温暖鼓励（<em>“先吃饭，吃完我们再想。”</em>），再搭配<strong>截止日期战神</strong>、<strong>AI 原住民</strong>、<strong>「再改改这张图」</strong>等两项特质。</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+“为什么同一配方，换一个批次就会开裂？”如果你选了材料与化学，这就是报到时拿到的问题。换到计算与仿真，连这一周该先做哪件事都会变。
+
+![六个研究方向和七种导师风格](docs/assets/screenshots/profile.png)
 
 <details>
-<summary><b>📖 展开速查：6 大研究方向连招、7 位导师风格与 11 项特质一览</b></summary>
+<summary><b>📖 6 大研究方向连招、7 位导师风格与 11 项特质一览</b></summary>
 
 <br>
 
@@ -200,56 +200,38 @@
 </details>
 
 ---
+## 📄 155 个取材于科研日常的剧情事件
 
-## 📄 155 个让同门沉默点头的瞬间，还有 Reviewer #2
+三次改签，四张票据，偏偏少了最要紧的那一张。有人在组会上被追问对照组，也有人刚跑出满分模型就发现了数据泄漏。轮到你，该怎么解释？
 
-<table>
-  <tbody>
-    <tr>
-      <td width="47%" valign="middle">
-        <p><strong>真实又好笑的科研日常</strong></p>
-        <ul>
-          <li><strong>23:58 正在输入中……</strong>：出现、消失、又出现</li>
-          <li><strong>颜色取名权</strong>：六瓶样品叫黑、挺黑、非常黑</li>
-          <li><strong>百分之百</strong>：刚想截图，小满按住了鼠标</li>
-          <li><strong>显然可得</strong>：昨天的四个字，今天的你想报案</li>
-          <li><strong>最后一颗螺丝</strong>：装完机，桌上多了一道判断题</li>
-          <li><strong>硬盘彩蛋</strong>：藏着 <code>多层结构_最终版_真的最终版</code></li>
-        </ul>
-        <p><strong>投稿返修 × 一页 PPT 挑战</strong></p>
-        <p>以五维稿件质量投稿《窄门学报》《交叉前沿》《意外结果通讯》，直面要求引 18 篇文献的 Reviewer #3；开题、中期与答辩 30 秒亮投影——周老师说<strong>“标题页也算一页”</strong>。</p>
-      </td>
-      <td width="53%" align="center" valign="middle">
-        <a href="docs/assets/screenshots/story.png"><img src="docs/assets/screenshots/story.png" alt="随机事件弹窗：出差的发票，三次改签与四张票据" width="100%"></a>
-        <br>
-        <sub>随机事件 · 「出差的发票」与即时成就提示</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+![出差的发票，补说明还是请假跑手续](docs/assets/screenshots/story.png)
 
----
+<details>
+<summary>看看期刊投稿、审稿与一页答辩怎么玩</summary>
+
+投稿时要考虑研究方向和期刊的匹配度。审稿人会要求你回应意见，组会上还得用一页幻灯片把问题、证据和结论讲清楚。你也可以先把毕业要求补齐，再考虑投稿。
+
+</details>
 
 ## 🎓 离校那一天，带走一张属于你的纪念卡
 
-<table>
-  <tbody>
-    <tr>
-      <td width="40%" align="center" valign="middle">
-        <a href="docs/assets/screenshots/card.png"><img src="docs/assets/screenshots/card.png" alt="游戏自动生成的 1080x1480 三年毕业纪念卡 PNG" width="100%"></a>
-      </td>
-      <td width="60%" valign="top">
-        <a href="docs/assets/screenshots/graduation.png"><img src="docs/assets/screenshots/graduation.png" alt="毕业结局界面：空下来的 404 窗边工位、钥匙、红皮记录本与橘猫" width="100%"></a>
-        <p></p>
-        <p><strong>12 种主结局 · 读博与求职后续篇 · 37 枚纪念章</strong></p>
-        <p>期刊发表与学位毕业<strong>分开结算</strong>——没收到录用信也可以顺利毕业。研三开放三条毕业纪念任务；通关读博线可体验博一至博四的接力故事，求职线可经历面试到第三年新工牌，还藏着需要摸猫、兑现约定与复核才能抵达的隐藏结局<strong>「多年以后」</strong>。</p>
-        <p>离校前翻开<strong>毕业留言簿</strong>，一键保存左侧同款 <strong>1080 × 1480 毕业纪念卡 PNG</strong> 与完整三年周记 TXT。</p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+论文录用和学位毕业分开结算。即使没等来录用信，你也可以毕业。收好三年的日记，翻开留言簿，看看谁还记得那天的早饭。
 
----
+<details>
+<summary>含剧透 · 查看一张纪念卡和毕业画面</summary>
+
+![毕业纪念卡示例](docs/assets/screenshots/card.png)
+
+![毕业结局示例](docs/assets/screenshots/graduation.png)
+
+</details>
+
+<details>
+<summary>含剧透 · 隐藏结局线索</summary>
+
+想遇见「多年以后」，可以留意摸猫、兑现约定和复核这三件事。读博和求职路线还有各自的后续故事。
+
+</details>
 
 ## 🏫 九处校园风景，电脑手机随时续写
 
@@ -262,33 +244,19 @@
 </div>
 
 <br>
+### 开始你的第一周
 
-<table>
-  <tbody>
-    <tr>
-      <td width="67%" valign="middle">
-        <p><strong>零门槛上手指南</strong></p>
-        <ul>
-          <li><strong>在线游玩</strong>：打开 <a href="https://noeyedeer001.github.io/GradDiary/">GitHub Pages</a> 即玩，电脑与手机竖屏皆适配</li>
-          <li><strong>离线单文件</strong>：从 <a href="https://github.com/noeyedeer001/GradDiary/releases">Releases</a> 下载独立 HTML，双击即可离线游玩</li>
-          <li><strong>轻松模式</strong>：报到页点「标准模式」切换 <strong>☀ 轻松模式</strong>，安心看剧情</li>
-          <li><strong>键盘快捷</strong>：<kbd>1</kbd>–<kbd>6</kbd> 选卡、<kbd>Backspace</kbd> 撤销、<kbd>Enter</kbd> 开周、<kbd>Esc</kbd> 关窗</li>
-          <li><strong>研究档案</strong>：随时核对学分、汇报、证据、论文与三本期刊匹配度</li>
-          <li><strong>跨设备存档</strong>：齿轮菜单导出 / 导入 JSON 备份，数据留在本地</li>
-          <li><strong>摸摸橘猫</strong>：每周摸一次加心情，攒够次数可解锁隐藏徽章与结局</li>
-        </ul>
-        <p><sub>💾 <strong>存档与隐私提示</strong>：进度存于本机浏览器 <code>localStorage</code>（含自动存档与 3 个手动存档位），不联网也不上传云端；清除浏览器缓存或换设备前，记得先导出 JSON 备份。</sub></p>
-      </td>
-      <td width="33%" align="center" valign="middle">
-        <a href="docs/assets/screenshots/mobile.png"><img src="docs/assets/screenshots/mobile.png" width="190" alt="390px 手机竖屏实机界面，完整适配移动浏览器触控操作"></a>
-        <br>
-        <sub>手机竖屏实机画面（390 × 844）</sub>
-      </td>
-    </tr>
-  </tbody>
-</table>
+- [在线游玩](https://noeyedeer001.github.io/GradDiary/) 或 [直接下载单文件 HTML](https://github.com/noeyedeer001/GradDiary/releases/download/v1.0.0-rc.1/GradDiary-v1.0.0-rc.1-offline.html)，在电脑浏览器打开即可离线玩。
+- 第一次玩可以在报到时切换到「轻松模式」。每周选满三张行动卡，再点「开始本周」。
+- 键盘支持 1–6 选卡、Backspace 撤销、Enter 开周、Esc 关闭弹窗。
+- 进度包含自动存档和三个手动存档位。换浏览器前可在设置里导出备份，再到新设备导入。
 
----
+<details>
+<summary>查看手机竖屏预览 · 390 × 844</summary>
+
+<img src="docs/assets/screenshots/mobile.png" width="285" alt="手机竖屏下的三时段排程">
+
+</details>
 
 ## 💌 把你们组的故事写进 404
 
@@ -314,7 +282,7 @@
 ---
 
 <details>
-<summary><b>🛠️ 开发者入口：本地构建、自动化验证与创作许可</b></summary>
+<summary><b>🛠️ 本地构建、自动化验证与创作许可</b></summary>
 
 <br>
 

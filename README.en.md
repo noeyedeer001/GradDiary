@@ -8,13 +8,17 @@
 
 Your labmate says the desk by the window is yours. The chair is yours too — once the orange cat wakes up.
 
+Three slots a week. Finish a figure, get some sleep, or keep a breakfast promise? Play through 18 weeks of a three-year master’s degree.
+
 <p>
   <a href="https://noeyedeer001.github.io/GradDiary/"><img src="docs/assets/btn-play-en.svg" height="46" alt="Play Online"></a>
   &nbsp;
   <a href="https://noeyedeer001.github.io/GradDiary/about.html#try"><img src="docs/assets/btn-try-en.svg" height="46" alt="Try One Turn"></a>
   &nbsp;
-  <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="docs/assets/btn-offline-en.svg" height="46" alt="Offline HTML"></a>
+  <a href="https://github.com/noeyedeer001/GradDiary/releases/download/v1.0.0-rc.1/GradDiary-v1.0.0-rc.1-offline.html"><img src="docs/assets/btn-offline-en.svg" height="46" alt="Offline HTML"></a>
 </p>
+
+<sub>Chinese-language game · No sign-in · Desktop &amp; mobile · Offline build v1.0.0-rc.1</sub>
 
 <p>
   <a href="https://github.com/noeyedeer001/GradDiary/releases"><img src="https://img.shields.io/github/v/release/noeyedeer001/GradDiary?include_prereleases&label=Release&color=b75336&style=flat" alt="Latest Release"></a>
@@ -33,11 +37,16 @@ Your labmate says the desk by the window is yours. The chair is yours too — on
 
 <p><strong>3 Years · 18 Pivotal Weeks · 6 STEM Fields · 7 Advisors · 11 Traits · 155 Events · 12 Endings</strong></p>
 
-<sub>Cozy pixel-art life sim · Simplified Chinese UI · No login · Zero backend · Synthesized Web Audio BGM · Desktop & Mobile</sub>
-
 </div>
 
-<br>
+> Your progress belongs to this browser. Export a JSON backup before switching devices or moving from the online game to the offline file.
+
+<details>
+<summary>Watch a 4-screen tour · Registration, project choice, planning and a dilemma</summary>
+
+![From Lab 404 to your first decision](docs/assets/tour.gif)
+
+</details>
 
 ## 🖥️ Step Inside Lab 404
 
@@ -95,8 +104,12 @@ Each of 18 pivotal weeks gives you **three time slots** for coursework/reading, 
 </table>
 
 ---
+## 🎓 The last day in Lab 404
 
-## 🎓 Take Home a Graduation Keepsake
+You can graduate without a journal acceptance. Take your three-year diary and a shareable keepsake home, then find out what your labmates remember.
+
+<details>
+<summary>Preview an ending and the keepsake card · Spoilers</summary>
 
 <table>
   <tbody>
@@ -113,6 +126,8 @@ Each of 18 pivotal weeks gives you **three time slots** for coursework/reading, 
     </tr>
   </tbody>
 </table>
+
+</details>
 
 ---
 
@@ -135,7 +150,7 @@ Each of 18 pivotal weeks gives you **three time slots** for coursework/reading, 
         <p><strong>Play Anywhere, Zero Setup</strong></p>
         <ul>
           <li><strong>Online</strong>: Play instantly on <a href="https://noeyedeer001.github.io/GradDiary/">GitHub Pages</a></li>
-          <li><strong>Offline</strong>: Save the standalone HTML from <a href="https://github.com/noeyedeer001/GradDiary/releases">Releases</a> (or <a href="docs/index.html">docs/index.html</a>) and open it locally</li>
+          <li><strong>Offline</strong> · <a href="https://github.com/noeyedeer001/GradDiary/releases/download/v1.0.0-rc.1/GradDiary-v1.0.0-rc.1-offline.html">Download the HTML file</a>, then open it in a desktop browser.</li>
           <li><strong>Controls</strong>: Click cards or press <kbd>1</kbd>–<kbd>6</kbd>, <kbd>Backspace</kbd> to undo, <kbd>Enter</kbd> to run the week, <kbd>Esc</kbd> to close modals</li>
           <li><strong>Local Saves</strong>: Auto-save + 3 manual slots in <code>localStorage</code> with JSON backup/restore</li>
         </ul>
