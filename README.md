@@ -27,7 +27,7 @@
 </p>
 
 <a href="https://noeyedeer001.github.io/GradDiary/">
-  <img src="docs/assets/room.png" alt="九月，阳光落在 404 实验室的工位和橘猫身上" width="100%">
+  <img src="docs/assets/screenshots/cover.png" alt="《研究生日记》封面：午后阳光洒进 404 实验室，窗边橘猫熟睡，点击领取工位钥匙即可开始" width="100%">
 </a>
 
 **硕士三年　/　18 个关键周　/　6 个理工方向　/　7 位导师风格　/　11 项科研特质　/　155 个真实事件　/　12 种主结局**
@@ -51,6 +51,13 @@
 </a>
 
 <sub>研一 · 十月，窗外的橘猫正在打盹，小满刚在群里问明早七点谁能陪她做对照。左下角可自由安排三个时段，悬停即预览连招与精力消耗。</sub>
+
+<br>
+
+| 新生报到 · 6 个理工方向 × 7 位周老师 | 155 个真实科研瞬间与校园事件 |
+| :---: | :---: |
+| [![新生报到页面：六大研究方向与七位导师风格](docs/assets/screenshots/profile.png)](docs/assets/screenshots/profile.png) | [![随机事件弹窗：出差的发票，三次改签与四张票据](docs/assets/screenshots/story.png)](docs/assets/screenshots/story.png) |
+| 从材料化学、计算仿真、AI 数据、物理测量、机械工程、理论数学中选定课题与导师，再搭配两项自带代价的科研特质开局。 | 每个事件都配有专属校园插画、两难选项与直观数值预告，你的决定还会在几周后带来意想不到的回音。 |
 
 ---
 
@@ -135,11 +142,28 @@
 - **带得走的毕业纪念品**：离校前一键导出 **1080 × 1480 毕业纪念卡 PNG**、**三年完整周记与毕业留言簿 TXT**，以及可跨设备迁移的 **JSON 完整备份**。
 
 <details>
-<summary><b>翻开校园九景原画</b>　·　从导师办公室、二食堂到毕业后空下来的 404 工位</summary>
+<summary><b>展开查看：毕业结局、专属 1080×1480 纪念卡 PNG、手机竖屏适配与校园九景原画</b></summary>
 
 <br>
 
+| 12 种主结局与读博 / 求职后续篇 | 一键导出 1080 × 1480 毕业纪念卡 PNG |
+| :---: | :---: |
+| [![毕业结局界面：空下来的 404 窗边工位、钥匙、红皮记录本与橘猫](docs/assets/screenshots/graduation.png)](docs/assets/screenshots/graduation.png) | <a href="docs/assets/screenshots/card.png"><img src="docs/assets/screenshots/card.png" width="320" alt="游戏自动生成的 1080x1480 三年毕业纪念卡 PNG"></a> |
+| 通关后可展开毕业留言簿，重温导师和同门记住的每一次约定；读博线与求职线还包含多幕毕业后故事。 | 自动统计你的研究、组会、熬夜、投稿、退稿、摸猫、兑现约定与 AI 断供次数，一键保存高清纪念卡与完整三年周记。 |
+
+<br>
+
+**校园九景原画**（导师办公室、组会教室、图书馆、二食堂、宿舍、校园湖畔、学术会议、火车站，以及毕业后空下来的 404）：
+
 ![校园九景，最后一格是毕业后空下来的 404](docs/assets/campus.png)
+
+<br>
+
+<div align="center">
+  <img src="docs/assets/screenshots/mobile.png" width="280" alt="390px 手机竖屏实机界面，完整适配移动浏览器触控操作">
+  <br>
+  <sub>手机竖屏实机界面（390 × 844，已通过 Chromium / Firefox / WebKit 三引擎自动验证）</sub>
+</div>
 
 </details>
 
